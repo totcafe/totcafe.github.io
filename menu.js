@@ -167,29 +167,19 @@ const MENU = [
     {"id":119,"ar":"آيس كريم مانجو","en":"Mango Ice Cream","price":65,"detailAr":"بولتين","detailEn":"Two scoops"},
     {"id":120,"ar":"آيس كريم فراولة","en":"Strawberry Ice Cream","price":65,"detailAr":"بولتين","detailEn":"Two scoops"}
   ]},
-  {"id":"soda-cocktail","ar":"كوكتيلات صودا","en":"Soda Cocktails","icon":"cocktail","items":[
-    {"id":65,"ar":"موخيتو","en":"Mojito","price":110},
-    {"id":66,"ar":"سكوتش مينت","en":"Scotch Mint","price":110},
-    {"id":67,"ar":"صَن شاين","en":"Sunshine","price":110},
-    {"id":68,"ar":"بلو سكاي","en":"Blue Sky","price":110},
+  {"id":"soda-cocktail","ar":"الصودا","en":"Soda","icon":"cocktail","items":[
     {"id":69,"ar":"تشيري كولا","en":"Cherry Cola","price":110},
-    {"id":70,"ar":"إلكتريك ليمون","en":"Electric Lemon","price":110},
-    {"id":71,"ar":"سوبرمان","en":"Superman","price":140},
-    {"id":72,"ar":"ريد بول باشن فروت","en":"Passion Fruit Red Bull","price":130}
+    {"id":67,"ar":"سان شاين","en":"Sunshine","price":110},
+    {"id":65,"ar":"موخيتو","en":"Mojito","price":110}
   ]},
-  {"id":"soft-drinks","ar":"مشروبات غازية","en":"Soft Drinks","icon":"soda","items":[
-    {"id":52,"ar":"مياه","en":"Water","price":25},
-    {"id":53,"ar":"سفن أب","en":"7UP","price":65},
-    {"id":54,"ar":"كوكاكولا","en":"Coca-Cola","price":65},
-    {"id":55,"ar":"بيبسي","en":"Pepsi","price":65},
-    {"id":56,"ar":"بيبسي دايت","en":"Pepsi Diet","price":65},
-    {"id":57,"ar":"في سفن","en":"V Seven","price":65},
-    {"id":58,"ar":"في كولا","en":"V Cola","price":65},
-    {"id":59,"ar":"تويست","en":"Twist","price":65},
-    {"id":60,"ar":"فيوري","en":"Fury","price":70},
-    {"id":61,"ar":"شويبس","en":"Schweppes","price":65},
-    {"id":62,"ar":"فيروز","en":"Fayrouz","price":65},
-    {"id":63,"ar":"بيريل","en":"Birell","price":65},
-    {"id":64,"ar":"ريد بول","en":"Red Bull","price":100}
+  {"id":"energy-drinks","ar":"مشروبات الطاقة","en":"Energy Drinks","icon":"energy","items":[
+    {"id":64,"ar":"ريد بول أوريجينال","en":"Red Bull Original","price":100},
+    {"id":155,"ar":"ريد بول شوغر فري","en":"Red Bull Sugarfree","price":130},
+    {"id":156,"ar":"ريد بول زيرو","en":"Red Bull Zero","price":130},
+    {"id":157,"ar":"ريد بول بيربل","en":"Red Bull Purple Edition","price":130,"detailAr":"توت الآساي","detailEn":"Açaí Berry"},
+    {"id":158,"ar":"ريد بول وايت","en":"Red Bull White Edition","price":130,"detailAr":"جوز الهند والتوت الأزرق","detailEn":"Coconut & Blueberry"},
+    {"id":159,"ar":"ريد بول سي بلو","en":"Red Bull Sea Blue Edition","price":130,"detailAr":"كرز وتوت بري","detailEn":"Cherry & Wild Berries"},
+    {"id":160,"ar":"ريد بول وينتر","en":"Red Bull Winter Edition","price":130,"detailAr":"بوميلو","detailEn":"Pomelo"},
+    {"id":72,"ar":"ريد بول باشن فروت","en":"Passion Fruit Red Bull","price":130}
   ]}
 ];

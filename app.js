@@ -41,10 +41,11 @@
   const category = id => categories.find(c => c.id === id);
   const winterIds = [19,128,35,9,121,14,10,129,15,31,130,33];
   const aliases = {
+    67:'سانشاين',65:'موهيتو مخيطو',69:'شيري كولا',155:'شوجر فري بدون سكر sugar free',
     1:'تركية تركي',2:'تركية ديبل',3:'فرنسية',6:'اسبرسو',7:'اسبرسو',8:'امريكانو americano',11:'ميكاتو mikato',12:'ميكاتو mikato',14:'ميكاتو mikato',
     18:'شوكولاتة ساخنة شوكولاته هوت شوكلت',19:'شوكولاتة ساخنة شوكولاته هوت شوكلت مارشميللو',21:'لاتيه اسباني سبانيش',26:'ابريق شاي',73:'موكا مثلجة',74:'لاتيه مثلج',75:'شوكولاتة مثلجة',77:'شاي مثلج',78:'ايس سبانش لاتيه spanish latte سبانيش',79:'لاتيه كراميل مثلج',128:'المخمل الاحمر',129:'التوت الازرق'
   };
-  const normalize = text => text.normalize('NFD').toLowerCase()
+  const normalize = text => text.replace(/ريدبول/g,'ريد بول').replace(/redbull/ig,'red bull').normalize('NFD').toLowerCase()
     .replace(/[\u0300-\u036f\u064b-\u065f\u0670ـ]/g,'').replace(/[ىي]/g,'ي').replace(/ة/g,'ه')
     .replace(/مايتشا/g,'ماتشا').replace(/بووبا/g,'بوبا').replace(/booba/g,'boba')
     .replace(/[^a-z0-9\u0621-\u064a]+/g,' ').trim();
@@ -151,7 +152,7 @@
     let html = '';
     if (isFull) {
       html = collection() + MENU.map(section =>
-        groupBlock(section,section.items.slice(0,4),section.items.length > 4 ? more(section.id) : '')).join('');
+        groupBlock(section,section.id === 'energy-drinks' ? section.items : section.items.slice(0,4),section.id !== 'energy-drinks' && section.items.length > 4 ? more(section.id) : '')).join('');
     } else {
       const title = favorites ? t('favorites') : query ? t('results') : selected === 'all' ? t('allMenu') : group[lang];
       const titleIcon = favorites ? 'heart' : query ? 'search' : group.icon;
