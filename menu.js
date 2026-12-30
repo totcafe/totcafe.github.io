@@ -8,24 +8,24 @@ const MENU = [
     {"id":5,"ar":"قهوة بالنوتيلا","en":"Nutella Coffee","price":75},
     {"id":6,"ar":"إسبريسو سنجل","en":"Single Espresso","price":70},
     {"id":7,"ar":"إسبريسو دبل","en":"Double Espresso","price":80},
-    {"id":8,"ar":"قهوة أمريكية","en":"American Coffee","price":85},
-    {"id":9,"ar":"كابتشينو","en":"Cappuccino","price":110},
-    {"id":10,"ar":"لاتيه","en":"Latte","price":110},
+    {"id":8,"ar":"قهوة أمريكية","en":"American Coffee","price":100},
+    {"id":9,"ar":"كابتشينو","en":"Cappuccino","price":115},
+    {"id":10,"ar":"لاتيه","en":"Latte","price":115},
     {"id":11,"ar":"ماكياتو سنجل","en":"Single Macchiato","price":85},
     {"id":12,"ar":"ماكياتو دبل","en":"Double Macchiato","price":95},
-    {"id":13,"ar":"كورتادو","en":"Cortado","price":95},
-    {"id":14,"ar":"كراميل ماكياتو","en":"Caramel Macchiato","price":120},
-    {"id":15,"ar":"موكا","en":"Mocha","price":120},
+    {"id":13,"ar":"كورتادو","en":"Cortado","price":100},
+    {"id":14,"ar":"كراميل ماكياتو","en":"Caramel Macchiato","price":160},
+    {"id":15,"ar":"موكا","en":"Mocha","price":160},
     {"id":16,"ar":"نسكافيه","en":"Nescafé","price":65},
     {"id":17,"ar":"نسكافيه بالحليب","en":"Nescafé with Milk","price":105},
-    {"id":18,"ar":"هوت شوكليت","en":"Hot Chocolate","price":110},
+    {"id":18,"ar":"هوت شوكليت","en":"Hot Chocolate","price":160},
     {"id":19,"ar":"هوت شوكليت مارشميلو","en":"Marshmallow Hot Chocolate","price":130},
     {"id":20,"ar":"فلات وايت","en":"Flat White","price":110},
-    {"id":21,"ar":"سبانش لاتيه","en":"Spanish Latte","price":120}
+    {"id":21,"ar":"سبانش لاتيه","en":"Spanish Latte","price":165}
   ]},
   {"id":"iced-coffee","ar":"قهوة مثلجة","en":"Iced Coffee","icon":"iced","items":[
     {"id":73,"ar":"آيس موكا","en":"Iced Mocha","price":130},
-    {"id":74,"ar":"آيس لاتيه","en":"Iced Latte","price":120},
+    {"id":74,"ar":"آيس لاتيه","en":"Iced Latte","price":125},
     {"id":75,"ar":"آيس شوكليت","en":"Iced Chocolate","price":130},
     {"id":76,"ar":"آيس كابتشينو","en":"Iced Cappuccino","price":120},
     {"id":77,"ar":"آيس تي","en":"Iced Tea","price":100},
@@ -33,7 +33,7 @@ const MENU = [
     {"id":79,"ar":"آيس كراميل لاتيه","en":"Iced Caramel Latte","price":130}
   ]},
   {"id":"hot-drinks","ar":"مشروبات ساخنة","en":"Hot Drinks","icon":"hot","items":[
-    {"id":22,"ar":"شاي","en":"Hot Tea","price":50},
+    {"id":22,"ar":"شاي","en":"Hot Tea","price":90},
     {"id":23,"ar":"شاي أخضر","en":"Green Tea","price":60},
     {"id":24,"ar":"شاي بالحليب","en":"Tea with Milk","price":80},
     {"id":25,"ar":"شاي بالنكهات","en":"Flavoured Tea","price":65},
@@ -60,9 +60,9 @@ const MENU = [
     {"id":38,"ar":"عصير مانجو","en":"Mango Juice","price":110},
     {"id":39,"ar":"مانجو وخوخ","en":"Mango & Peach","price":130},
     {"id":40,"ar":"مانجو وكيوي","en":"Mango & Kiwi","price":130},
-    {"id":41,"ar":"عصير فراولة","en":"Strawberry Juice","price":110},
-    {"id":42,"ar":"عصير جوافة","en":"Guava Juice","price":110},
-    {"id":43,"ar":"عصير برتقال","en":"Orange Juice","price":105},
+    {"id":41,"ar":"عصير فراولة","en":"Strawberry Juice","price":95},
+    {"id":42,"ar":"عصير جوافة","en":"Guava Juice","price":95},
+    {"id":43,"ar":"عصير برتقال","en":"Orange Juice","price":95},
     {"id":44,"ar":"عصير ليمون","en":"Lemon Juice","price":95},
     {"id":45,"ar":"ليمون بالنعناع","en":"Mint Lemonade","price":100},
     {"id":46,"ar":"عصير بطيخ","en":"Watermelon Juice","price":120},
@@ -75,20 +75,20 @@ const MENU = [
   {"id":"dessert","ar":"حلويات","en":"Desserts","icon":"cake","items":[
     {"id":121,"ar":"مولتن كيك","en":"Molten Chocolate Cake","price":100},
     {"id":122,"ar":"مولتن كيك عيد ميلاد","en":"Birthday Molten Cake","price":150},
-    {"id":123,"ar":"شوكولاتة كيك","en":"Chocolate Cake","price":125},
+    {"id":123,"ar":"شوكولاتة كيك","en":"Chocolate Cake","price":165},
     {"id":124,"ar":"كيكة شوكولاتة لعيد الميلاد","en":"Chocolate Birthday Cake","price":150},
-    {"id":125,"ar":"تشيز كيك كلاسيك","en":"Classic Cheesecake","price":120},
+    {"id":125,"ar":"تشيز كيك كلاسيك","en":"Classic Cheesecake","price":155},
     {"id":126,"ar":"تشيز كيك لعيد الميلاد","en":"Birthday Cheesecake","price":150},
     {"id":127,"ar":"براونيز","en":"Brownies","price":85},
     {"id":128,"ar":"ريد فيلفت كيك","en":"Red Velvet Cake","price":125},
-    {"id":129,"ar":"تشيز كيك بلو بيري","en":"Blueberry Cheesecake","price":130},
-    {"id":130,"ar":"تيراميسو","en":"Tiramisu","price":130},
+    {"id":129,"ar":"تشيز كيك بلو بيري","en":"Blueberry Cheesecake","price":170},
+    {"id":130,"ar":"تيراميسو","en":"Tiramisu","price":165},
     {"id":131,"ar":"إنجلش كيك","en":"English Cake","price":80}
   ]},
   {"id":"bakery","ar":"مخبوزات","en":"Bakery","icon":"bakery","items":[
-    {"id":132,"ar":"كوكيز شوكولاتة","en":"Chocolate Cookies","price":80},
+    {"id":132,"ar":"كوكيز شوكولاتة","en":"Chocolate Cookies","price":125},
     {"id":133,"ar":"مافن بلو بيري","en":"Blueberry Muffin","price":80},
-    {"id":134,"ar":"مافن شوكولاتة","en":"Chocolate Muffin","price":80}
+    {"id":134,"ar":"مافن شوكولاتة","en":"Chocolate Muffin","price":100}
   ]},
   {"id":"sandwiches","ar":"ساندوتشات","en":"Sandwiches","icon":"sandwich","items":[
     {"id":139,"ar":"تركي مدخن وإيمنتال","en":"Smoked Turkey & Emmental","price":145},
@@ -115,7 +115,7 @@ const MENU = [
   {"id":"croissants","ar":"كرواسون","en":"Croissants","icon":"croissant","items":[
     {"id":135,"ar":"كرواسون تشيكن سيزر","en":"Chicken Caesar Croissant","price":155,"detailAr":"كرواسون بالزبدة مع دجاج مشوي، خس، بارميزان وصوص سيزر.","detailEn":"Butter croissant with grilled chicken, lettuce, parmesan & Caesar dressing."},
     {"id":136,"ar":"كرواسون سموكد تركي","en":"Smoked Turkey Croissant","price":145,"detailAr":"كرواسون بالزبدة مع تركي مدخن، جبنة شيدر وخس طازج.","detailEn":"Butter croissant with smoked turkey, cheddar cheese & fresh lettuce."},
-    {"id":137,"ar":"كرواسون روست بيف","en":"Roast Beef Croissant","price":150,"detailAr":"كرواسون بالزبدة مع روست بيف، شيدر، خس وصوص هاني ماسترد.","detailEn":"Butter croissant with roast beef, cheddar cheese, lettuce & honey mustard."},
+    {"id":137,"ar":"كرواسون روست بيف","en":"Roast Beef Croissant","price":170,"detailAr":"كرواسون بالزبدة مع روست بيف، شيدر، خس وصوص هاني ماسترد.","detailEn":"Butter croissant with roast beef, cheddar cheese, lettuce & honey mustard."},
     {"id":138,"ar":"كرواسون تونة","en":"Tuna Croissant","price":150,"detailAr":"كرواسون بالزبدة مع تونة، خس ومخلل.","detailEn":"Butter croissant with tuna mix, lettuce & pickles."}
   ]},
   {"id":"frappe","ar":"فرابيه","en":"Frappé","icon":"frappe","items":[
@@ -127,11 +127,11 @@ const MENU = [
     {"id":87,"ar":"ميلك شيك مانجو","en":"Mango Milkshake","price":130},
     {"id":88,"ar":"ميلك شيك توت","en":"Berries Milkshake","price":130},
     {"id":89,"ar":"ميلك شيك توت مشكّل","en":"Mixed Berry Milkshake","price":140},
-    {"id":90,"ar":"ميلك شيك كراميل","en":"Caramel Milkshake","price":130},
+    {"id":90,"ar":"ميلك شيك كراميل","en":"Caramel Milkshake","price":140},
     {"id":91,"ar":"ميلك شيك فراولة","en":"Strawberry Milkshake","price":130},
     {"id":92,"ar":"ميلك شيك شوكولاتة","en":"Chocolate Milkshake","price":130},
     {"id":93,"ar":"ميلك شيك أوريو","en":"Oreo Milkshake","price":140},
-    {"id":94,"ar":"ميلك شيك فانيليا","en":"Vanilla Milkshake","price":120},
+    {"id":94,"ar":"ميلك شيك فانيليا","en":"Vanilla Milkshake","price":140},
     {"id":95,"ar":"ميلك شيك لوتس","en":"Lotus Milkshake","price":130}
   ]},
   {"id":"smoothie","ar":"سموذي","en":"Smoothies","icon":"smoothie","items":[
