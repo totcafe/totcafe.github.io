@@ -6,12 +6,12 @@ const MENU = [
     {"id":3,"ar":"قهوة فرنساوي","en":"French Coffee","price":80},
     {"id":4,"ar":"قهوة بالبندق","en":"Hazelnut Coffee","price":85},
     {"id":5,"ar":"قهوة بالنوتيلا","en":"Nutella Coffee","price":75},
-    {"id":6,"ar":"إسبريسو سنجل","en":"Single Espresso","price":70},
+    {"id":6,"ar":"إسبريسو سنجل","en":"Single Espresso","price":80},
     {"id":7,"ar":"إسبريسو دبل","en":"Double Espresso","price":80},
     {"id":8,"ar":"قهوة أمريكية","en":"American Coffee","price":100},
     {"id":9,"ar":"كابتشينو","en":"Cappuccino","price":115},
     {"id":10,"ar":"لاتيه","en":"Latte","price":115},
-    {"id":11,"ar":"ماكياتو سنجل","en":"Single Macchiato","price":85},
+    {"id":11,"ar":"ماكياتو سنجل","en":"Single Macchiato","price":95},
     {"id":12,"ar":"ماكياتو دبل","en":"Double Macchiato","price":95},
     {"id":13,"ar":"كورتادو","en":"Cortado","price":100},
     {"id":14,"ar":"كراميل ماكياتو","en":"Caramel Macchiato","price":160},
@@ -24,11 +24,11 @@ const MENU = [
     {"id":21,"ar":"سبانش لاتيه","en":"Spanish Latte","price":165}
   ]},
   {"id":"iced-coffee","ar":"قهوة مثلجة","en":"Iced Coffee","icon":"iced","items":[
-    {"id":73,"ar":"آيس موكا","en":"Iced Mocha","price":130},
+    {"id":73,"ar":"آيس موكا","en":"Iced Mocha","price":160},
     {"id":74,"ar":"آيس لاتيه","en":"Iced Latte","price":125},
     {"id":75,"ar":"آيس شوكليت","en":"Iced Chocolate","price":130},
     {"id":76,"ar":"آيس كابتشينو","en":"Iced Cappuccino","price":120},
-    {"id":77,"ar":"آيس تي","en":"Iced Tea","price":100},
+    {"id":77,"ar":"آيس تي","en":"Iced Tea","price":115},
     {"id":78,"ar":"قهوة إسبانية مثلجة","en":"Iced Spanish Coffee","price":130},
     {"id":79,"ar":"آيس كراميل لاتيه","en":"Iced Caramel Latte","price":130}
   ]},
@@ -51,7 +51,7 @@ const MENU = [
     {"id":37,"ar":"سحلب أوريو","en":"Oreo Sahlab","price":130}
   ]},
   {"id":"matcha","ar":"ماتشا","en":"Matcha","icon":"leaf","items":[
-    {"id":83,"ar":"آيس ماتشا لاتيه","en":"Iced Matcha Latte","price":130},
+    {"id":83,"ar":"آيس ماتشا لاتيه","en":"Iced Matcha Latte","price":125},
     {"id":84,"ar":"ماتشا بجوز الهند","en":"Coconut Matcha","price":130},
     {"id":85,"ar":"آيس ماتشا","en":"Iced Matcha","price":110},
     {"id":86,"ar":"سبانش ماتشا","en":"Spanish Matcha","price":110}
@@ -92,12 +92,12 @@ const MENU = [
   ]},
   {"id":"sandwiches","ar":"ساندوتشات","en":"Sandwiches","icon":"sandwich","items":[
     {"id":139,"ar":"تركي مدخن وإيمنتال","en":"Smoked Turkey & Emmental","price":145},
-    {"id":140,"ar":"باجيت بني بالتونة","en":"Tuna on Brown Baguette","price":150},
+    {"id":140,"ar":"باجيت بني بالتونة","en":"Tuna on Brown Baguette","price":175},
     {"id":141,"ar":"بافلو تشيكن","en":"Buffalo Chicken","price":155},
     {"id":142,"ar":"تشيكن تندوري","en":"Tandoori Chicken","price":155},
     {"id":143,"ar":"تشيكن رانش","en":"Ranch Chicken","price":155},
     {"id":144,"ar":"تشيكن سريراتشا","en":"Sriracha Chicken","price":155},
-    {"id":145,"ar":"ساندوتش تريبل تشيز","en":"Triple Cheese Sandwich","price":140},
+    {"id":145,"ar":"ساندوتش تريبل تشيز","en":"Triple Cheese Sandwich","price":175},
     {"id":146,"ar":"كلوب ساندوتش","en":"Club Sandwich","price":155},
     {"id":147,"ar":"هوم تاون باربيكيو","en":"Hometown BBQ","price":155}
   ]},
@@ -114,7 +114,7 @@ const MENU = [
   ]},
   {"id":"croissants","ar":"كرواسون","en":"Croissants","icon":"croissant","items":[
     {"id":135,"ar":"كرواسون تشيكن سيزر","en":"Chicken Caesar Croissant","price":155,"detailAr":"كرواسون بالزبدة مع دجاج مشوي، خس، بارميزان وصوص سيزر.","detailEn":"Butter croissant with grilled chicken, lettuce, parmesan & Caesar dressing."},
-    {"id":136,"ar":"كرواسون سموكد تركي","en":"Smoked Turkey Croissant","price":145,"detailAr":"كرواسون بالزبدة مع تركي مدخن، جبنة شيدر وخس طازج.","detailEn":"Butter croissant with smoked turkey, cheddar cheese & fresh lettuce."},
+    {"id":136,"ar":"كرواسون سموكد تركي","en":"Smoked Turkey Croissant","price":165,"detailAr":"كرواسون بالزبدة مع تركي مدخن، جبنة شيدر وخس طازج.","detailEn":"Butter croissant with smoked turkey, cheddar cheese & fresh lettuce."},
     {"id":137,"ar":"كرواسون روست بيف","en":"Roast Beef Croissant","price":170,"detailAr":"كرواسون بالزبدة مع روست بيف، شيدر، خس وصوص هاني ماسترد.","detailEn":"Butter croissant with roast beef, cheddar cheese, lettuce & honey mustard."},
     {"id":138,"ar":"كرواسون تونة","en":"Tuna Croissant","price":150,"detailAr":"كرواسون بالزبدة مع تونة، خس ومخلل.","detailEn":"Butter croissant with tuna mix, lettuce & pickles."}
   ]},
@@ -125,7 +125,7 @@ const MENU = [
   ]},
   {"id":"milkshake","ar":"ميلك شيك","en":"Milkshakes","icon":"shake","items":[
     {"id":87,"ar":"ميلك شيك مانجو","en":"Mango Milkshake","price":130},
-    {"id":88,"ar":"ميلك شيك توت","en":"Berries Milkshake","price":130},
+    {"id":88,"ar":"ميلك شيك توت","en":"Berries Milkshake","price":140},
     {"id":89,"ar":"ميلك شيك توت مشكّل","en":"Mixed Berry Milkshake","price":140},
     {"id":90,"ar":"ميلك شيك كراميل","en":"Caramel Milkshake","price":140},
     {"id":91,"ar":"ميلك شيك فراولة","en":"Strawberry Milkshake","price":130},
